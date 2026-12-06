@@ -9,7 +9,7 @@
 | Name                   | Author |
 |------------------------|--------|
 | [Prestige Bronze](Campaigns/PrestigeBronze/) | tobylane |
-| [Spaces](Campaigns/Spaces/)                  | Lewri    |
+| [Spaces](Campaigns/Spaces/)                  | Blais    |
 
 ### Levels
 
