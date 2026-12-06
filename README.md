@@ -18,6 +18,7 @@
 | [Earlytown](Levels/Earlytown/)                   | Matroftt                                        |
 | [Grand Hospital](Levels/GrandHospital/) (remake) | Matroftt                                        |
 | [Heaven Town](Levels/HeavenTown/)                | Kyan Klock                                      |
+| [Hell's Creek](Levels/Hell's%20Creek/)           | Kyan Klock
 | [High Volume Maps](Levels/HighVolumeMaps/)       | Shawn "fusionstream" Seet                       |
 | [Old Hillside](Levels/OldHillside/)              | Raven "Edgewurth" Penfold                       |
 | [Sandbox](Levels/Sandbox/)                       | Edvin "Lego3" Linge \| Jannikergudingenreklamus |
